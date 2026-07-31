@@ -1,0 +1,67 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
+
+# Qwen models, downloads, generated audio, private voices and prompts
+models/
+**/models/
+voice-store/
+**/voice-store/
+launcher-logs/
+**/launcher-logs/
+download-partials-backup/
+**/download-partials-backup/
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.m4a
+*.aac
+*.pcm
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.onnx
+
+# Web
+node_modules/
+**/node_modules/
+**/web/dist/
+**/web/.vite/
+
+# Unreal Engine
+**/Binaries/
+**/Intermediate/
+**/Saved/
+**/DerivedDataCache/
+**/.vs/
+
+# Local project/session state
+.codex/
+**/.codex/
+.env
+.env.*
+!.env.example
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.user
+*.suo
+*.log
+*.tmp
+*.bak

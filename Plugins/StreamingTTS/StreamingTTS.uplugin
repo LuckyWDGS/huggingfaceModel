@@ -1,0 +1,30 @@
+{
+  "FileVersion": 3,
+  "Version": 1,
+  "VersionName": "1.0.0",
+  "FriendlyName": "流式文本转语音（TTS）",
+  "Description": "通过版本化 WebSocket 协议接收本地 TTS 服务生成的 PCM 音频，并在 Unreal Engine 中进行流式播放，可选连接 MultiProviderLLM。",
+  "Category": "人工智能",
+  "CreatedBy": "DemoAIMCP",
+  "CanContainContent": false,
+  "IsBetaVersion": true,
+  "Installed": false,
+  "Modules": [
+    {
+      "Name": "StreamingTTS",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    },
+    {
+      "Name": "StreamingTTSLLMBridge",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    }
+  ],
+  "Plugins": [
+    {
+      "Name": "MultiProviderLLM",
+      "Enabled": true
+    }
+  ]
+}

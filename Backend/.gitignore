@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.mypy_cache/
+.ruff_cache/
+.venv/
+dist/
+build/
+*.egg-info/
+models/
+voice-store/
+launcher-logs/
+web/node_modules/
+web/dist/
+web/.vite/

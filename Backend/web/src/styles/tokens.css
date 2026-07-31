@@ -1,0 +1,19 @@
+:root {
+  color-scheme: light;
+  --bg: #f7f9fb;
+  --surface: #ffffff;
+  --nav: #111c29;
+  --nav-muted: #9cabbc;
+  --text: #17202a;
+  --muted: #667085;
+  --border: #dfe5ec;
+  --accent: #087cf0;
+  --accent-soft: #eaf4ff;
+  --success: #16a365;
+  --warning: #d88913;
+  --danger: #dc3545;
+  --radius: 10px;
+  --shadow: 0 8px 26px rgb(15 23 42 / 7%);
+  --sidebar: 190px;
+  font-family: Inter, "Segoe UI", "Microsoft YaHei UI", "Microsoft YaHei", sans-serif;
+}
